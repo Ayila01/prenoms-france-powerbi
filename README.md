@@ -4,7 +4,7 @@
 
 Analyser l'évolution des prénoms donnés en France depuis 1900
 afin d'identifier les principales tendances et variations selon
-les générations.
+les générations. 
 
 ## Analyses réalisées
 
